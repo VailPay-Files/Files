@@ -1,0 +1,20 @@
+{
+  "steam_id": 27148287,
+  "enabled": 1,
+  "gameassembly_size": "0x081F1000",
+  "gameassembly_time": "0x6B25229D",
+  "gameassembly_sha256": "4d66edc6f5ac561e3ed59f345a90b6daacd34bc3715090a60bbec31b1525f910",
+  "metadata_sha256": "d4ef898ce686d9fe9175cc2a225812d5284cdcdb2ed28abe1b6a1070700ffbd1",
+  "unityplayer_sha256": "410852b9efc50a720bba9b110930e7d1ab9dbb00f35499b4f84e3d1172f093f1",
+  "unity_gom_rva": "0x2277BB8",
+  "scene_hook_validated": 0,
+  "rva_set_player_rotation": "0x00C3B7E0",
+  "rva_player_set_look": "0x00C3BA20",
+  "rva_brain_push_call": "0x0",
+  "rva_brain_push_state": "0x00DD8090",
+  "rva_brain_output_camera": "0x00DD9D20",
+  "rva_camera_get_fov": "0x0624CD00",
+  "rva_cursor_add": "0x0",
+  "rva_cursor_remove": "0x000F20DE0",
+  "rva_battle_input_get": "0x04567240"
+}
