@@ -1,6 +1,7 @@
-{
+
   "steam_id": 27148287,
   "enabled": 1,
+  "gameassembly_size": "0x09DBA000",
   "gameassembly_size": "0x09AD5000",
   "gameassembly_time": "0x6B3374BD",
   "gameassembly_sha256": "70CF467457F22A15DFB1A8707E0CE2FA99EB630ECD891DAC6B9335776419249E",
